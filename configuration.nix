@@ -53,10 +53,12 @@
 };
   environment.systemPackages = [
     pkgs.sbctl
+	pkgs.tpm2-tools
+	pkgs.cryptsetup
   ];
      services ={
 	desktopManager.plasma6.enable = true;
-	desktopManager.plasma-login-manager.enable = true;
+	displayManager.plasma-login-manager.enable = true;
 	xserver.enable = true;
 };
 
