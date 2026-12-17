@@ -10,7 +10,7 @@
 {
   # You can import other NixOS modules here
   imports = [
-    ./hardware-configuration.nix
+	#./hardware-configuration.nix
     ./modules/audio.nix
     ./modules/battery.nix
     ./modules/boot.nix
