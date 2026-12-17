@@ -1,20 +1,20 @@
 { config, pkgs, ... }:
 {
 #This tells the cpu how hard it should push.
-services.auto-cpufreq={
-	enable = true;
-	settings = {
-		battery = {
-			governor = "powersave";
-			turbo = "never";
-			  };
-		charger = {
-			governor = "performance";
-			turbo = "auto";
-			  };
-			};
-};
-
+#services.auto-cpufreq={
+#	enable = true;
+#	settings = {
+#		battery = {
+#			governor = "powersave";
+#			turbo = "never";
+#			  };
+#		charger = {
+#			governor = "performance";
+#			turbo = "auto";
+#			  };
+#			};
+#};
+#
 #Nixos's power-management. Gives stuff like sleep and hibernate.
 powerManagement={
 	enable = true;
