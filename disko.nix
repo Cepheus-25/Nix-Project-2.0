@@ -21,13 +21,11 @@
               				content = {
                 			type = "luks";
                 			name = "crypted";
+						#	settings = { 
+					#	crypttabExtraOpts = ["tpm2-device=auto"];
+					#	};
                 # disable settings.keyFile if you want to use interactive password entry
                 #passwordFile = "/tmp/secret.key"; # Interactive
-                			settings = {
-						allowDiscards = true;
-						keyFile = "/tmp/secret.key";
-						   };
-					additionalKeyFiles = [ "/tmp/additionalSecret.key" ];
 						content = {
 							type = "btrfs";
 							extraArgs = [ "-f" ];
@@ -62,10 +60,9 @@
               				content = {
                 				type = "luks";
                 				name = "store-crypted";
-                				settings = {
-                  				keyFile = "/tmp/storage-secret.key";
-                					   };
-						additionalKeyFiles = [ "/tmp/storage-additionalSecret.key" ];
+                				#	settings = { 
+					#	crypttabExtraOpts = ["tpm2-device=auto"];
+					#	};
 						content = {
 							type = "btrfs";
 							extraArgs = [ "-f" ];
