@@ -12,3 +12,7 @@ To generate a nixos hardware file nixos-generate-config --no-filesystems --root 
 Copy the files
 
 Install sudo nixos-install --flake .#Andromeda reboot
+
+After boot you can turn on tpm 2.0 way unlocking the system as it can get annoying really soon.
+#This is a command on the nixos wiki. I would read it first
+systemd-cryptenroll --wipe-slot=tpm2 --tpm2-device=auto /dev/disk/by-uuid/YOUR-UUID
