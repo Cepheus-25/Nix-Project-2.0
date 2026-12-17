@@ -27,4 +27,10 @@ services.avahi = {
 };
 #To connect printers with usb
 services.ipp-usb.enable = true;
+
+zramSwap = {
+	enable = true;
+	algorithm = "zstd";
+	memoryPercent = 30;
+};
 }
